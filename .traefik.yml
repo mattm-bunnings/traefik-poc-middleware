@@ -1,0 +1,10 @@
+displayName: Original URL and PathBase Middleware
+
+type: middleware
+
+import: github.com/mattm-bunnings/traefik-poc-middleware
+
+summary: Add X-ORIGINAL-BASE-URL and X-Forwarded-PathBase headers to the request if non-existent. Else pass through the existing headers.
+
+testData:
+  defaultPathBase: "/"
